@@ -1,5 +1,20 @@
 # shiki-transformer-color-highlight
 
+> [!WARNING]
+> **Deprecated:** This package has been moved into the official [`@shikijs/transformers`](https://github.com/shikijs/shiki) package starting with [Shiki v4.8.0](https://github.com/shikijs/shiki/releases/tag/v4.8.0) ([#1394](https://github.com/shikijs/shiki/pull/1394)). This repository is archived and no longer maintained.
+>
+> ### Migration
+>
+> ```bash
+> pnpm add @shikijs/transformers colorjs.io
+> ```
+>
+> ```ts
+> import { transformerColorHighlight } from '@shikijs/transformers/color-highlight'
+> ```
+>
+> See the [official documentation](https://shiki.style/packages/transformers#transformercolorhighlight) and the [Shiki repository](https://github.com/shikijs/shiki) for more details.
+
 [![npm version][npm-version-src]][npm-version-href]
 [![npm downloads][npm-downloads-src]][npm-downloads-href]
 [![bundle][bundle-src]][bundle-href]
